@@ -1,0 +1,23 @@
+:root {
+    --bg-color: #f0f0f0;
+    --text-color: #000;
+}
+
+.dark-theme {
+    --bg-color: #333;
+    --text-color: #fff;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.card {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    border: 1px solid var(--text-color);
+}
+
+
